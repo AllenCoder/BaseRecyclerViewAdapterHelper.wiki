@@ -8,8 +8,8 @@ public class QuickAdapter extends BaseQuickAdapter<Status> {
     }
 
     @Override
-    protected void convert(BaseViewHolder helper, Status item) {
-        helper.setText(R.id.tweetName, item.getUserName())
+    protected void convert(BaseViewHolder viewHolder, Status item) {
+        viewHolder.setText(R.id.tweetName, item.getUserName())
                 .setText(R.id.tweetText, item.getText())
                 .setText(R.id.tweetDate, item.getCreatedAt())
                 .setVisible(R.id.tweetRT, item.isRetweet())
@@ -25,4 +25,4 @@ public class QuickAdapter extends BaseQuickAdapter<Status> {
 
 2. 重写`convert`方法
 
-         通过`BaseViewHolder`点出各种常用方法，如果有自定义控件或者`BaseViewHolder`没有提供的方法，就可以通过`getView`方法来实现获取控件，然后进行的操作。
+         通过viewHolder点出各种常用方法，如果有自定义控件或者viewHolder没有提供的方法，就可以通过getView方法来实现获取控件，然后进行的操作。
