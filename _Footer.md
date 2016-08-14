@@ -1,1 +1,0 @@
-用[这里](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/releases)的真实发行版本号, 替换 `VERSION_CODE` , 例如 `v1.9.8`
