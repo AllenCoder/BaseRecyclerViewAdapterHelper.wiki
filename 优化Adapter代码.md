@@ -18,10 +18,11 @@ public class QuickAdapter extends BaseQuickAdapter<Status> {
     }
 }
 ```
-- 继承`BaseQuickAdapter`基类
+#使用步骤
+1. 继承`BaseQuickAdapter`基类
 
-     泛型为List的数据类型
+         泛型为List的数据类型
 
 2. 重写`convert`方法
 
-     通过`BaseViewHolder`点出各种常用方法，如果有自定义控件或者`BaseViewHolder`没有提供的方法，就可以通过`getView`方法来实现获取控件，然后进行的操作。
+         通过`BaseViewHolder`点出各种常用方法，如果有自定义控件或者`BaseViewHolder`没有提供的方法，就可以通过`getView`方法来实现获取控件，然后进行的操作。
