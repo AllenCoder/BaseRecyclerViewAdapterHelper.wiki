@@ -1,5 +1,5 @@
-#Use it item  click 
-Adapter
+#Item的点击事件
+通过mRecyclerView.addOnItemTouchListener,传入OnItemClickListener。
 ```java
 mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 
@@ -11,34 +11,8 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
         });
         
 ```
-#Use it item child click
-first you should register child view id 
-``` 
- @Override
-    protected void convert(BaseViewHolder helper, Status item) {
-        helper.setText(R.id.tweetName, item.getUserName())
-                .setText(R.id.tweetText, item.getText())
-                .setText(R.id.tweetDate, item.getCreatedAt())
-                .setVisible(R.id.tweetRT, item.isRetweet())
-                .addOnClickListener(R.id.tweetAvatar)
-                .addOnClickListener(R.id.tweetName)
-                .addOnLongClickListener(R.id.tweetText)
-                .linkify(R.id.tweetText);
-        Glide.with(mContext).load(item.getUserAvatar()).crossFade().placeholder(R.mipmap.def_head).transform(new GlideCircleTransform(mContext)).into((ImageView) helper.getView(R.id.tweetAvatar));
-    }
-```
-and then
-
-```java
-   mRecyclerView.addOnItemTouchListener(new OnItemChildClickListener( ) {
-            @Override
-            public void SimpleOnItemChildClick(BaseQuickAdapter adapter, View view, int position) {
-                Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
-
-            }
-        });
-```
-#Use it item long click
+#Item的长按事件
+通过mRecyclerView.addOnItemTouchListener,传入OnItemLongClickListener。
 ```java
  mRecyclerView.addOnItemTouchListener(new OnItemLongClickListener( ) {
             @Override
@@ -48,8 +22,35 @@ and then
             }
         });
 ```
-#use it item child long click
-Adapter
+
+#Item子控件的点击事件
+需要先在adapter的convert方法里面通过viewHolder.addOnClickListener绑定一下的控件id
+``` 
+ @Override
+    protected void convert(BaseViewHolder viewHolder, Status item) {
+        viewHolder.setText(R.id.tweetName, item.getUserName())
+                .setText(R.id.tweetText, item.getText())
+                .setText(R.id.tweetDate, item.getCreatedAt())
+                .setVisible(R.id.tweetRT, item.isRetweet())
+                .addOnClickListener(R.id.tweetAvatar)
+                .addOnClickListener(R.id.tweetName)
+                .linkify(R.id.tweetText);
+       
+    }
+```
+然后在Activity的mRecyclerView.addOnItemTouchListener,传入OnItemChildClickListener。
+```java
+   mRecyclerView.addOnItemTouchListener(new OnItemChildClickListener( ) {
+            @Override
+            public void SimpleOnItemChildClick(BaseQuickAdapter adapter, View view, int position) {
+                Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
+
+            }
+        });
+```
+
+#Item子控件的长按事件
+需要先在adapter的convert方法里面通过viewHolder.addOnLongClickListener绑定一下的控件id
 ``` 
  @Override
     protected void convert(BaseViewHolder helper, Status item) {
@@ -57,14 +58,12 @@ Adapter
                 .setText(R.id.tweetText, item.getText())
                 .setText(R.id.tweetDate, item.getCreatedAt())
                 .setVisible(R.id.tweetRT, item.isRetweet())
-                .addOnClickListener(R.id.tweetAvatar)
-                .addOnClickListener(R.id.tweetName)
                 .addOnLongClickListener(R.id.tweetText)
                 .linkify(R.id.tweetText);
-        Glide.with(mContext).load(item.getUserAvatar()).crossFade().placeholder(R.mipmap.def_head).transform(new GlideCircleTransform(mContext)).into((ImageView) helper.getView(R.id.tweetAvatar));
+      
     }
 ```
-Activity
+然后在Activity的mRecyclerView.addOnItemTouchListener,传入OnItemChildLongClickListener。
 ```java
  mRecyclerView.addOnItemTouchListener(new OnItemChildLongClickListener( ) {
             @Override
@@ -73,8 +72,8 @@ Activity
             }
         });
 ```
-#if you wish to implement various forms of click
-Activity
+#如果添加了多种不同的Item事件
+重写以下任意方法
 ```java
  mRecyclerView.addOnItemTouchListener(new SimpleClickListener() {
             @Override
