@@ -64,7 +64,7 @@ replace **VERSION_CODE** with real version name such as v1.9.8 released in [Here
  
          Simple to add custom group view and child view
  		
- - [Use it custom item view type](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Multiple-item)
+ - [Use it custom item view type](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Use-it-custom-item-view-type)
  
          Support the different custom type of View
  - [Use it setEmptyView](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Use-it-setEmptyView)
