@@ -47,3 +47,5 @@ public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<Multiple
 
 }
 ```
+如有多布局有两行布局的item都是一样的，如图：
+![](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/develop/demo_res/multiple_demo.png)
