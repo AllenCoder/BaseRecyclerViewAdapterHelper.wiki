@@ -1,9 +1,9 @@
-# Use it add adaptar Animation
 
-## Show
+
+# Show
 ![animation](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/animation.gif)
 
-## How to use?
+## Getting started
 Just to openLoadAnimation (default ALPHAIN animation)
 ``` java
 quickAdapter.openLoadAnimation();
