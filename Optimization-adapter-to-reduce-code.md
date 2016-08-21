@@ -1,6 +1,4 @@
-# Optimization adapter to reduce code
 
----------------
 ### Item View
 ![Item View](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/item_view.png)
 ## Getting started
@@ -23,7 +21,7 @@ public class QuickAdapter extends BaseQuickAdapter<Status> {
 ```
 ## Steps for usage
 
-1. extend BaseQucikAdapter
+  1. extend BaseQucikAdapter
 ```
 public class YourAdapter extends BaseQuickAdapter<T> {
     public YourAdapter(int layoutResId, List data) {
@@ -38,7 +36,7 @@ public class YourAdapter extends BaseQuickAdapter<T> {
     }
 }
 ```
-2. override *convert*
+  2. override *convert*
 
 ```java
  	@Override
@@ -48,11 +46,8 @@ public class YourAdapter extends BaseQuickAdapter<T> {
         cardView.setCardBackgroundColor(Color.parseColor(item.getColorStr()));
     }
 ```
-3. how to get postion
+  3. how to get postion
 ```
 int position=viewhodler.getLayoutPosition();
 ```
-[Join us][1]
-
-
-  [1]: https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Home/
+[**Join us**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%8A%A0%E5%85%A5%E6%88%91%E4%BB%AC)
