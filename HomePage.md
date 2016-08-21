@@ -40,7 +40,7 @@ replace **VERSION_CODE** with real version name such as v1.9.8 released in [Here
 
  - [Optimization adapter to reduce code](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Optimization-adapter-to-reduce-code)
  
-       compare with original adapter ,we reduce 70% of the code 。
+         compare with original adapter ,we reduce 70% of the code 。
   
  - [Add item click and item chlid click](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Add-OnItemClickLister)
  
@@ -51,11 +51,11 @@ replace **VERSION_CODE** with real version name such as v1.9.8 released in [Here
 
  - [Use it add adaptar Animation](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/add-adaptar-Animation)
  
-       Line of code to easily to switch 5 kind of default animation 
+         Line of code to easily to switch 5 kind of default animation 
        
  - [Use it add header and footer](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Add-footview-and-headview)
 
-       Easy to add headView and footView like ListView
+         Easy to add headView and footView like ListView
        
  - [Use it load more](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Pull-up-to-loadMore)
   
