@@ -1,9 +1,9 @@
-# Pull up to loadMore
-## Show
+
+# Show
 ![load_more](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/load_more.gif)
 
-## How to use ?
-register RequestLoadMoreListener ，the sliding back when the last call onLoadMoreRequested Item method.
+# Getting started
+Register RequestLoadMoreListener ，the sliding back when the last call onLoadMoreRequested Item method.
 ``` java
 mQuickAdapter.setOnLoadMoreListener(new BaseQuickAdapter.RequestLoadMoreListener() {
             @Override
