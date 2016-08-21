@@ -24,7 +24,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 ```
 
 #Item子控件的点击事件
-需要先在adapter的convert方法里面通过viewHolder.addOnClickListener绑定一下的控件id
+1. 在adapter的convert方法里面通过viewHolder.addOnClickListener绑定一下的控件id
 ``` 
  @Override
     protected void convert(BaseViewHolder viewHolder, Status item) {
@@ -38,7 +38,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
        
     }
 ```
-然后在Activity的mRecyclerView.addOnItemTouchListener,传入OnItemChildClickListener。
+2. 在Activity的mRecyclerView.addOnItemTouchListener,传入OnItemChildClickListener。
 ```java
    mRecyclerView.addOnItemTouchListener(new OnItemChildClickListener( ) {
             @Override
@@ -50,7 +50,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 ```
 
 #Item子控件的长按事件
-需要先在adapter的convert方法里面通过viewHolder.addOnLongClickListener绑定一下的控件id
+1. 在adapter的convert方法里面通过viewHolder.addOnLongClickListener绑定一下的控件id
 ``` 
  @Override
     protected void convert(BaseViewHolder helper, Status item) {
@@ -63,7 +63,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
       
     }
 ```
-然后在Activity的mRecyclerView.addOnItemTouchListener,传入OnItemChildLongClickListener。
+2. 在Activity的mRecyclerView.addOnItemTouchListener,传入OnItemChildLongClickListener。
 ```java
  mRecyclerView.addOnItemTouchListener(new OnItemChildLongClickListener( ) {
             @Override
@@ -97,3 +97,4 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
             }
         });
 ``` 
+> 这里采用了缺省适配器模式
