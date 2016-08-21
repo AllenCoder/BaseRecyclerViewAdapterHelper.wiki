@@ -62,20 +62,20 @@ replace **VERSION_CODE** with real version name such as v1.9.8 released in [Here
         Pull up to  load more and you can default different layout ,exception tips 
  - [Add Group](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Add-group)
  
-       Simple to add custom group view and child view
+         Simple to add custom group view and child view
  		
  - [Use it custom item view type](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Multiple-item)
  
-       Support the different custom type of View
+         Support the different custom type of View
  - [Use it setEmptyView](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Use-it-setEmptyView)
 
-        Support to setEmptyView  Easier tha ListView
+          Support to setEmptyView  Easier tha ListView
  - [Use it drag and swipe item](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Use-it-drag-and-swipe-item)
 
-        Simple to open dray and swipe
+          Simple to open dray and swipe
  - [Expandable Item](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Expandable-Item)
 
-        More powerful than ExpandableListView,Support level
+          More powerful than ExpandableListView,Support level
  
  >[**Join us**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%8A%A0%E5%85%A5%E6%88%91%E4%BB%AC) |  [**common issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
