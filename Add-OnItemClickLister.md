@@ -1,7 +1,3 @@
-# Add OnItemClickLister
-
-
-
 ## Use it item click
 
 ``` java
