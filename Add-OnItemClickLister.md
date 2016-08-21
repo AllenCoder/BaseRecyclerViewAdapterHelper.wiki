@@ -1,7 +1,5 @@
----
-title: Add OnItemClickLister
+# Add OnItemClickLister
 
----
 
 
 ## Use it item click
@@ -102,5 +100,6 @@ override differnet click
                 Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
             }
         });
-```
-[Join us][https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki]
+```		
+
+[**Join us**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%8A%A0%E5%85%A5%E6%88%91%E4%BB%AC) 
