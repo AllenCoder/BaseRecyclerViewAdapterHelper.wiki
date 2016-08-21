@@ -59,4 +59,4 @@ public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<Multiple
         });
 ```
 通过重写他的SapnSize来重用ImageView。
-假设`GridLayoutManager`的`spanCount`是3，那么第二行的`spanSize`就是3,然后第三个、第四个、第五个、item的`spanSize`就是1。
+假设`GridLayoutManager`的`spanCount`是3，那么第一个、第二个、item的`spanSize`就是3，因为要占据一行（和权重差不多的意思）,然后第三个、第四个、第五个、item的`spanSize`就是1。
