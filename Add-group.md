@@ -20,8 +20,10 @@ public class MySection extends SectionEntity<Video> {
     }
 }
 ```
- 2. adapter construct requires two different layout id, first is the item layout, the second is the head ,the item data loading on ***convert***, the head data will be load ***convertHead*** method
----
+
+
+2. adapter construct requires two different layout id, first is the item layout, the second is the head ,the item data loading on ***convert***, the head data will be load ***convertHead*** method
+
 
 ``` java
 public class SectionAdapter extends BaseSectionQuickAdapter<MySection> {
