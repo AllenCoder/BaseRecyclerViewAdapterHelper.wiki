@@ -49,7 +49,7 @@ replace **VERSION_CODE** with real version name such as v1.9.8 released in [Here
     - OnItemLongClickListener
     - OnItemChildLongClickListener 
 
- - [Use it add adaptar Animation](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/add-adaptar-Animation)
+ - [Use it add adaptar animation](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Add-adaptar-animation)
  
          Line of code to easily to switch 5 kind of default animation 
        
