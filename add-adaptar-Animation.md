@@ -1,5 +1,3 @@
-
-
 # Show
 ![animation](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/animation.gif)
 
