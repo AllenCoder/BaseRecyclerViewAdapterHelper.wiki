@@ -3,7 +3,7 @@
 
 ![Paste_Image.png](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/develop/demo_res/logo.jpg)  
 
-## How to use?
+## Getting started
 
 Add it in your root build.gradle at the end of repositories:
 
@@ -33,27 +33,49 @@ dependencies {
 
 ```
 
-you can use this [**VERSION_CODE**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/releases)  to replace
+replace **VERSION_CODE** with real version name such as v1.9.8 released in [Here](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/releases) 
 > notice: **Both have to write**, or else can not be loaded successfully.
 
 # What can it do ?
 
- - Optimization adapter to reduce code
- ` compare with original adapter ,we reduce 70% of the code 。`
+ - [Optimization adapter to reduce code](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Optimization-adapter-to-reduce-code)
+ 
+       compare with original adapter ,we reduce 70% of the code 。
   
- - Add item click and item chlid click
+ - [Add item click and item chlid click](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Add-OnItemClickLister)
+ 
     - OnItemClickListener 
     - OnItemChildClickListener
     - OnItemLongClickListener
     - OnItemChildLongClickListener 
 
- - Use it add adaptar Animation
- - Use it add header and footer
- - Use it load more
- - Use it custom item view type
- - Use it setEmptyView
- - Use it drag and swipe item
- - Expandable Item
+ - [Use it add adaptar Animation](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/add-adaptar-Animation)
  
- >[**add us**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%8A%A0%E5%85%A5%E6%88%91%E4%BB%AC) |  [**common issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+       Line of code to easily to switch 5 kind of default animation 
+       
+ - [Use it add header and footer](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Add-footview-and-headview)
+
+       Easy to add headView and footView like ListView
+       
+ - [Use it load more](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Pull-up-to-loadMore)
+  
+        Pull up to  load more and you can default different layout ,exception tips 
+ - [Add Group](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Add-group)
+ 
+       Simple to add custom group view and child view
+ 		
+ - [Use it custom item view type](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Multiple-item)
+ 
+       Support the different custom type of View
+ - [Use it setEmptyView](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Use-it-setEmptyView)
+
+        Support to setEmptyView  Easier tha ListView
+ - [Use it drag and swipe item](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Use-it-drag-and-swipe-item)
+
+        Simple to open dray and swipe
+ - [Expandable Item](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki/Expandable-Item)
+
+        More powerful than ExpandableListView,Support level
+ 
+ >[**Join us**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%8A%A0%E5%85%A5%E6%88%91%E4%BB%AC) |  [**common issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
