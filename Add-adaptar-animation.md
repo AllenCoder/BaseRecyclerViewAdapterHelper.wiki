@@ -1,3 +1,5 @@
+
+
 # Show
 ![animation](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/animation.gif)
 
@@ -47,7 +49,4 @@ The default animation for each item only once, if you want to repeat the animati
 ``` java
 mQuickAdapter.isFirstOnly(false);
 ```
-[Join us][1]
-
-
-  [1]: https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki
+ >[**Welcome**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) |  [**New issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/issues)
