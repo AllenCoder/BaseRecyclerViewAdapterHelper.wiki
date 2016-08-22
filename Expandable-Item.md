@@ -74,7 +74,7 @@ public class ExpandableUseActivity extends Activity {
     }
 }
 ```
-[Join us](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/wiki)
+ >[**Welcome**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) |  [**New issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/issues)
 
 
 
