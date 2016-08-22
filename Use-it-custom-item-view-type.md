@@ -52,6 +52,20 @@ public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<Multiple
 
 }
 ```
-[**Join us**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%8A%A0%E5%85%A5%E6%88%91%E4%BB%AC) 
+If there are multiple layout item two rows layout is the same, as shown:
+![multiple_demo](https://raw.githubusercontent.com/CymChad/BaseRecyclerViewAdapterHelper/develop/demo_res/multiple_demo.png)
+
+Through the above picture, we can see that the second line is the third line item also ImageView, this time ImageView can be reused, we can use GridLayoutManager
+``` java
+ multipleItemAdapter.setSpanSizeLookup(new BaseQuickAdapter.SpanSizeLookup() {
+            @Override
+            public int getSpanSize(GridLayoutManager gridLayoutManager, int position) {
+                return data.get(position).getSpanSize();
+            }
+        });
+```
+By rewriting his SapnSize reuse ImageView. Suppose GridLayoutManager of spanCount is 3, then the first, second, item 3 of spanSize is because to occupy a line (and weight similar meaning), then the third, fourth, fifth, item of spanSize It is 1.
+
+ >[**Welcome**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) |  [**New issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/issues)
 
 
