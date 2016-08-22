@@ -21,7 +21,8 @@ public class QuickAdapter extends BaseQuickAdapter<Status> {
 ```
 ## Steps for usage
 
-  1. extend BaseQucikAdapter
+ 1. extend BaseQucikAdapter
+
 ```
 public class YourAdapter extends BaseQuickAdapter<T> {
     public YourAdapter(int layoutResId, List data) {
@@ -50,4 +51,4 @@ public class YourAdapter extends BaseQuickAdapter<T> {
 ```
 int position=viewhodler.getLayoutPosition();
 ```
-[**Join us**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%8A%A0%E5%85%A5%E6%88%91%E4%BB%AC)
+ >[**Welcome**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) |  [**New issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/issues)
