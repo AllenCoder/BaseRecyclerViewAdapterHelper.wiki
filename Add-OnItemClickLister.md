@@ -15,7 +15,7 @@
         });
 
 ```
-#Use it item long click
+## Use it item long click
 
 ```java
  2. adapter.setOnItemLongClickListener(new BaseQuickAdapter.OnItemLongClickListener() {
@@ -28,7 +28,7 @@
         });
 ```
 
-#Use it item child click
+## Use it item child click
 
 3.- first register child view id in adapter
 ```Java
@@ -54,7 +54,7 @@
             }
         });
 ```
-Use it item child long click
+## Use it item child long click
 
 4. - first register child view id in adapter
 ``` Java
@@ -138,8 +138,10 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
             }
         });
 ```
+
 ## Use it item child long click
 - first register child view id in adapter
+
 ```java
  @Override
     protected void convert(BaseViewHolder helper, Status item) {
