@@ -91,7 +91,7 @@ Item子控件的长按事件
 mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 
             @Override
-            public void SimpleOnItemClick(BaseQuickAdapter adapter, View view, int position) {
+            public void onSimpleItemClick(BaseQuickAdapter adapter, View view, int position) {
                 Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
                 
             }
@@ -103,7 +103,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 ```java
  mRecyclerView.addOnItemTouchListener(new OnItemLongClickListener( ) {
             @Override
-            public void SimpleOnItemLongClick(BaseQuickAdapter adapter, View view, int position) {
+            public void onSimpleItemLongClick(BaseQuickAdapter adapter, View view, int position) {
                 Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
 
             }
@@ -129,7 +129,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 ```java
    mRecyclerView.addOnItemTouchListener(new OnItemChildClickListener( ) {
             @Override
-            public void SimpleOnItemChildClick(BaseQuickAdapter adapter, View view, int position) {
+            public void onSimpleItemChildClick(BaseQuickAdapter adapter, View view, int position) {
                 Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
 
             }
@@ -154,7 +154,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 ```java
  mRecyclerView.addOnItemTouchListener(new OnItemChildLongClickListener( ) {
             @Override
-            public void SimpleOnItemChildLongClick(BaseQuickAdapter adapter, View view, int position) {
+            public void onSimpleItemChildLongClick(BaseQuickAdapter adapter, View view, int position) {
                 Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
             }
         });
