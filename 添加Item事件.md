@@ -1,8 +1,8 @@
-#Item的点击事件 （目前实现了两种点击事件的设置模式 ，任意选择一种即可)
+# Item的点击事件 （目前实现了两种点击事件的设置模式 ，任意选择一种即可)
 
 > 一 adapter.setOnItemClickListener(listener)即可
 
-#Item的点击事件
+## Item的点击事件
 ```Java
 1.  adapter.setOnItemClickListener(new BaseQuickAdapter.OnItemClickListener() {
             @Override
@@ -14,7 +14,7 @@
 
 ```
 
-#Item的长按事件
+## Item的长按事件
 
 ```java
  2. adapter.setOnItemLongClickListener(new BaseQuickAdapter.OnItemLongClickListener() {
@@ -27,7 +27,7 @@
         });
 ```
 
-#Item子控件的点击事件
+## Item子控件的点击事件
 
 3. 在adapter的convert方法里面通过viewHolder.addOnClickListener绑定一下的控件id
 ```Java
@@ -98,7 +98,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
         });
         
 ```
-#Item的长按事件
+## Item的长按事件
 通过mRecyclerView.addOnItemTouchListener,传入OnItemLongClickListener。
 ```java
  mRecyclerView.addOnItemTouchListener(new OnItemLongClickListener( ) {
@@ -110,7 +110,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
         });
 ```
 
-#Item子控件的点击事件
+## Item子控件的点击事件
 1. 在adapter的convert方法里面通过viewHolder.addOnClickListener绑定一下的控件id
 ``` 
  @Override
@@ -136,7 +136,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
         });
 ```
 
-#Item子控件的长按事件
+## Item子控件的长按事件
 1. 在adapter的convert方法里面通过viewHolder.addOnLongClickListener绑定一下的控件id
 ``` 
  @Override
@@ -159,7 +159,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
             }
         });
 ```
-#如果添加了多种不同的Item事件
+## 如果添加了多种不同的Item事件
 重写以下任意方法
 ```java
  mRecyclerView.addOnItemTouchListener(new SimpleClickListener() {
