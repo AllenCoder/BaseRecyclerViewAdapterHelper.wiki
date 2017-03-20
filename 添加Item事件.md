@@ -53,9 +53,11 @@
             }
         });
 ```
+
 Item子控件的长按事件
 
 4. 在adapter的convert方法里面通过viewHolder.addOnLongClickListener绑定一下的控件id
+
 ``` Java
  @Override
     protected void convert(BaseViewHolder helper, Status item) {
@@ -87,6 +89,7 @@ Item子控件的长按事件
 ------------------------------------
 
 > 二 通过mRecyclerView.addOnItemTouchListener,传入OnItemClickListener。
+
 ```java
 mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 
@@ -99,7 +102,9 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
         
 ```
 ## Item的长按事件
+
 通过mRecyclerView.addOnItemTouchListener,传入OnItemLongClickListener。
+
 ```java
  mRecyclerView.addOnItemTouchListener(new OnItemLongClickListener( ) {
             @Override
@@ -111,7 +116,9 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 ```
 
 ## Item子控件的点击事件
+
 1. 在adapter的convert方法里面通过viewHolder.addOnClickListener绑定一下的控件id
+
 ``` 
  @Override
     protected void convert(BaseViewHolder viewHolder, Status item) {
@@ -125,7 +132,9 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
        
     }
 ```
+
 2. 在Activity的mRecyclerView.addOnItemTouchListener,传入OnItemChildClickListener。
+
 ```java
    mRecyclerView.addOnItemTouchListener(new OnItemChildClickListener( ) {
             @Override
@@ -137,7 +146,9 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 ```
 
 ## Item子控件的长按事件
+
 1. 在adapter的convert方法里面通过viewHolder.addOnLongClickListener绑定一下的控件id
+
 ``` 
  @Override
     protected void convert(BaseViewHolder helper, Status item) {
@@ -150,7 +161,9 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
       
     }
 ```
+
 2. 在Activity的mRecyclerView.addOnItemTouchListener,传入OnItemChildLongClickListener。
+
 ```java
  mRecyclerView.addOnItemTouchListener(new OnItemChildLongClickListener( ) {
             @Override
@@ -160,7 +173,9 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
         });
 ```
 ## 如果添加了多种不同的Item事件
+
 重写以下任意方法
+
 ```java
  mRecyclerView.addOnItemTouchListener(new SimpleClickListener() {
             @Override
@@ -184,4 +199,5 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
             }
         });
 ``` 
+
 > 这里采用了缺省适配器模式
