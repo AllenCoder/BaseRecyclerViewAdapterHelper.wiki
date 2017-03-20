@@ -1,5 +1,92 @@
+#Item的点击事件 （目前实现了两种点击事件的设置模式 ，任意选择一种即可)
+
+> 一 adapter.setOnItemClickListener(listener)即可
+
 #Item的点击事件
-通过mRecyclerView.addOnItemTouchListener,传入OnItemClickListener。
+```Java
+1.  adapter.setOnItemClickListener(new BaseQuickAdapter.OnItemClickListener() {
+            @Override
+            public void onItemClick(BaseQuickAdapter adapter, View view, int position) {
+                Log.d(TAG, "onItemClick: ");
+                Toast.makeText(ItemClickActivity.this, "onItemClick" + position, Toast.LENGTH_SHORT).show();
+            }
+        });
+
+```
+
+#Item的长按事件
+
+```java
+ 2. adapter.setOnItemLongClickListener(new BaseQuickAdapter.OnItemLongClickListener() {
+            @Override
+            public boolean onItemLongClick(BaseQuickAdapter adapter, View view, int position) {
+                Log.d(TAG, "onItemLongClick: ");
+                Toast.makeText(ItemClickActivity.this, "onItemLongClick" + position, Toast.LENGTH_SHORT).show();
+                return false;
+            }
+        });
+```
+
+#Item子控件的点击事件
+
+3. 在adapter的convert方法里面通过viewHolder.addOnClickListener绑定一下的控件id
+```Java
+ @Override
+    protected void convert(BaseViewHolder viewHolder, Status item) {
+        viewHolder.setText(R.id.tweetName, item.getUserName())
+                .setText(R.id.tweetText, item.getText())
+                .setText(R.id.tweetDate, item.getCreatedAt())
+                .setVisible(R.id.tweetRT, item.isRetweet())
+                .addOnClickListener(R.id.tweetAvatar)
+                .addOnClickListener(R.id.tweetName)
+                .linkify(R.id.tweetText);
+       
+    }
+```
+```Java
+ adapter.setOnItemChildClickListener(new BaseQuickAdapter.OnItemChildClickListener() {
+            @Override
+            public boolean onItemChildClick(BaseQuickAdapter adapter, View view, int position) {
+                Log.d(TAG, "onItemChildClick: ");
+                Toast.makeText(ItemClickActivity.this, "onItemChildClick" + position, Toast.LENGTH_SHORT).show();
+                return false;
+            }
+        });
+```
+Item子控件的长按事件
+
+4. 在adapter的convert方法里面通过viewHolder.addOnLongClickListener绑定一下的控件id
+``` Java
+ @Override
+    protected void convert(BaseViewHolder helper, Status item) {
+        helper.setText(R.id.tweetName, item.getUserName())
+                .setText(R.id.tweetText, item.getText())
+                .setText(R.id.tweetDate, item.getCreatedAt())
+                .setVisible(R.id.tweetRT, item.isRetweet())
+                .addOnLongClickListener(R.id.tweetText)
+                .linkify(R.id.tweetText);
+      
+    }
+
+```
+
+```Java
+
+  adapter.setOnItemChildLongClickListener(new BaseQuickAdapter.OnItemChildLongClickListener() {
+            @Override
+            public void onItemChildLongClick(BaseQuickAdapter adapter, View view, int position) {
+                Log.d(TAG, "onItemChildLongClick: ");
+                Toast.makeText(ItemClickActivity.this, "onItemChildLongClick" + position, Toast.LENGTH_SHORT).show();
+            }
+        });
+```
+-------------------------------------------
+
+如果不想采用上述方式 ，选用以下的方案也是可行的，我们同样采用缺省适配器模式提供了多态方案组合搭配
+
+------------------------------------
+
+> 二 通过mRecyclerView.addOnItemTouchListener,传入OnItemClickListener。
 ```java
 mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 
