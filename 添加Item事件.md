@@ -54,7 +54,7 @@
         });
 ```
 
-Item子控件的长按事件
+## Item子控件的长按事件
 
 4. 在adapter的convert方法里面通过viewHolder.addOnLongClickListener绑定一下的控件id
 
